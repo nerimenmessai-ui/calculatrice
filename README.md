@@ -12,9 +12,7 @@
 
 # \- Rihem Ben Nejma : addsub.c
 
-# \- Mariem Nasser : mul.c
-
-# \- (nom du 4e membre) : div.c
+# \- Mariem Nasser : mul.c, div.c
 
 # 
 
